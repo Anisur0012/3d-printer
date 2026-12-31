@@ -1,0 +1,52 @@
+component,quantity,purchase_link,price_usd
+2020 extrusion 500 mm,5,https://robu.in/product/easymech-20x20-t-slot-aluminium-extrusion-profile-500-mm/,2.56
+2020 extrusion 1500 mm,2,https://robu.in/product/easymech-20x20-t-slot-aluminium-extrusion-profile-1500-mm/,7.90
+2020 extrusion 1000 mm,2,https://robu.in/product/easymech-20x20-t-slot-aluminium-extrusion-profile-1000-mm/,4.91
+mgn12h rail 0.5 m with carriage,2,https://www.electronicscomp.com/mgn12h-linear-guide-rail-0.5m-with-sliding-block,24.36
+mgn12h rail 1 m with carriage,1,https://www.electronicscomp.com/mgn12h-linear-guide-rail-1m-with-sliding-block,34.40
+nema17 motor 4.2 kg-cm,4,https://www.electronicscomp.com/nema17-4.2kg-cm-single-shaft-stepper-motor,7.25
+orbiter v2 extruder with motor,1,https://dc3d.in/shop/voron-v2-4-parts/orbiter-extruder-v2-0/,48.10
+v6 hotend 24v 60w set 1,1,https://dc3d.in/shop/voron-v2-4-parts/v6-voron-hotend-with-bimetal-heatbreak-24v-60w/,20.30
+btt octopus v1.1 f407,1,https://dc3d.in/shop/voron-v2-4-parts/bigtreetech-octopus-v1-1-f407-control-board/,72.69
+tmc2209 v1.3 driver,5,https://dc3d.in/shop/voron-v2-4-parts/bigtreetech-tmc2209-v1-3-stepper-motor-driver/,4.80
+raspberry pi zero 2 w with header,1,https://robu.in/product/raspberry-pi-zero-2-w-with-header/,30.67
+sandisk micro sd 64 gb,1,https://makerbazar.in/products/sandisk-64gb-micro-sd-card-class-10-memory-card-for-mobile-rpi,4.16
+mean well lrs-350-24,1,https://www.electronicscomp.com/lrs-350-24-mean-well-power-supply-350w-24v-14.6a,25.85
+creality ender 3 s1 hotbed 24v 270w,1,https://robu.in/product/creality-hotbed-kit-for-ender-3-s1/,21.06
+pei sheet 235 x 235 with magnet,1,https://robu.in/product/two-trees-double-side-pei-texturedpei-235x235-hotbed-for-3d-printer/,17.60
+10 mm smooth rod 400 mm,4,https://novo3d.in/10mm-smooth-rod/,1.66
+lm10uu bearing,4,https://novo3d.in/lm10uu-10mm-bearing/,0.63
+t8 lead screw 400 mm 4 start with nut,2,https://zbotic.in/product/400mm-trapezoidal-4-start-lead-screw-8mm-thread-2mm-pitch-lead-screw-with-copper-nut/,3.02
+coupler 5 mm to 8 mm,2,https://www.electronicscomp.com/aluminum-flexible-coupling-coupler-helical-shaft-5mm-x-8mm,0.95
+gt2 belt 6 mm wide 5 m,1,https://robu.in/product/5-meter-x-gt2-open-timing-belt-6mm-width/,4.18
+gt2 20t idler with teeth 5 mm bore,6,https://robu.in/product/2gt-20-teeth-pulley-wheel-for-belt-6mm-perlin/,1.05
+gt2 idler without teeth 5 mm bore,2,https://novo3d.in/idler-pulley/,0.78
+gt2 20t pulley 5 mm bore,2,https://dc3d.in/shop/voron-v2-4-parts/gt2-timing-pulley-20teeth-5mm-bore/,1.06
+sn04-p probe pnp normally open,1,https://robu.in/product/green-sn04-p-pnp-dc10-30v-inductive-proximity-sensor-switch/,1.41
+5015 blower 24v,1,https://dc3d.in/shop/electronics/fans/5015-blower-fan-gdstime-make/,5.87
+3010 fan 24v,1,https://dc3d.in/shop/electronics/fans/3010-axial-fan-gdstime-make/,4.27
+limit switch with 3 pins,2,https://novo3d.in/mechanical-limit-switch/,0.20
+thermal fuse 125 c 15a,1,https://dc3d.in/shop/voron-v2-4-parts/thermal-fuse-125-degree/,2.13
+inlet with switch and fuse holder,1,https://www.flipkart.com/symfonia-10a-250v-ac-rocker-switch-power-socket-3-pin-iec320-c14-inlet-module-plug-fuse-electronic-components-hobby-kit/p/itm89012703a8021,1.65
+mains cord 3 pin to c13,1,https://makerbazar.in/products/240v-ac-power-cord-3-pin-to-iec-c-13-female-cable,0.74
+t5a 250v slow blow fuse 5x20,3,local shop,0.11
+blade fuse holder 10 awg,1,https://sharvielectronics.com/product/10awg-50a-copper-wire-waterproof-in-line-blade-fuse-holder/,1.66
+blade fuse holder 18 awg,2,https://sharvielectronics.com/product/18awg-15a-copper-wire-waterproof-in-line-blade-fuse-holder/,0.43
+15a blade fuse,2,https://sharvielectronics.com/product/15a-car-blade-fuse/,0.07
+7.5a blade fuse,4,https://sharvielectronics.com/product/7-5a-car-blade-fuse/,0.08
+2020 corner bracket,16,https://dc3d.in/shop/hardwares/corner-bracket-for-2020-extrusion/,0.27
+m5 hammer t-nut 10 pack,6,https://robu.in/product/easymech-m5-ms-t-nut-hammer-head-for-2020-series-aluminium-extrusion-profile-10-pcs/,2.02
+m5 x 12 bolt 10 pack,6,https://www.electronicscomp.com/ht-socket-button-head-cap-allen-bolt-m5-x-12-10-pieces-pack,0.81
+m3 hammer t-nut 10 pack,3,https://robocraze.com/products/hammer-drop-in-t-nut-m3-10-6-t,1.41
+m3 bolts mixed,1,local shop,4.28
+m4 bolts and washers and standoffs,1,local shop,4.28
+rubber feet,4,https://dc3d.in/shop/voron-v0-1-parts/rubber-feet-38mm-x-19mm-2/,0.52
+wires,1,local shop,9.62
+ring terminals and ferrules and sleeving,1,local shop,5.35
+micro usb otg to usb c data cable,1,local shop,2.14
+bed foam 235 x 235 x 5 mm,1,local shop,2.67
+front idler brackets and top corner plates,1,local laser cutting,8.55
+base panel 420 x 420 x 3 mm,1,local laser cutting,5.35
+printed parts in abs or asa,1,local printing service,16.04
+v-0 filament or print,1,local printing service,4.28
+total,,,556.18
