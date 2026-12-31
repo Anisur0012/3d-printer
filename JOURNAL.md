@@ -186,7 +186,7 @@ first plan was homing without switches the driver feels when the motor is stuck 
 
 ![the head near the rods and idlers](workflow/images/50-head-near-the-idlers.png)
 
-**Total time spent:**
+**Total time spent: 2h**
 
 ## December 19, 2026: adding the x and y switches
 
